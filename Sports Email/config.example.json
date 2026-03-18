@@ -1,0 +1,45 @@
+{
+  "email": {
+    "sender_email": "your_email@gmail.com",
+    "receiver_emails": ["recipient1@example.com"],
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "password": "your_gmail_app_password_here"
+  },
+  "settings": {
+    "max_stories_per_league": 3,
+    "news_age_hours": 24,
+    "leagues": [
+      "NCAA Football",
+      "NCAA Basketball",
+      "NFL",
+      "NBA",
+      "MLB"
+    ]
+  },
+  "notes": {
+    "gmail_setup": "For Gmail, you need to use an App Password. Go to: Google Account → Security → 2-Step Verification → App passwords",
+    "other_smtp_providers": {
+      "outlook": {
+        "smtp_server": "smtp-mail.outlook.com",
+        "smtp_port": 587
+      },
+      "yahoo": {
+        "smtp_server": "smtp.mail.yahoo.com",
+        "smtp_port": 587
+      }
+    }
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,262 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <meta charset="utf-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <style>
+                body {
+                    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+                    max-width: 800px;
+                    margin: 0 auto;
+                    padding: 20px;
+                    background: linear-gradient(180deg, #f0f9ff 0%, #e0f2fe 100%);
+                }
+                .header {
+                    background: linear-gradient(135deg, #1e293b 0%, #334155 50%, #1e40af 100%);
+                    color: white;
+                    padding: 30px 20px;
+                    border-radius: 16px;
+                    margin-bottom: 25px;
+                    text-align: center;
+                    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+                }
+                .header h1 {
+                    margin: 0;
+                    font-size: 36px;
+                    font-weight: 800;
+                    letter-spacing: -0.5px;
+                    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+                }
+                .header p {
+                    margin: 10px 0 0 0;
+                    font-size: 16px;
+                    opacity: 0.95;
+                    font-weight: 500;
+                }
+                .league-section {
+                    background: white;
+                    padding: 0;
+                    margin-bottom: 20px;
+                    border-radius: 12px;
+                    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+                    overflow: hidden;
+                    border: 2px solid #e5e7eb;
+                }
+                .league-header {
+                    padding: 18px 20px;
+                    margin: 0;
+                }
+                .league-title {
+                    font-size: 24px;
+                    font-weight: 800;
+                    margin: 0;
+                    color: white;
+                    text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                }
+                .league-content {
+                    padding: 20px;
+                }
+                .news-item {
+                    margin-bottom: 18px;
+                    padding: 16px;
+                    background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+                    border-radius: 8px;
+                    border-left: 4px solid #cbd5e1;
+                    transition: all 0.3s ease;
+                }
+                .news-item:last-child {
+                    margin-bottom: 0;
+                }
+                .news-item:hover {
+                    transform: translateX(4px);
+                    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+                }
+                .news-title {
+                    font-size: 17px;
+                    font-weight: 700;
+                    margin: 0 0 10px 0;
+                    line-height: 1.4;
+                }
+                .news-title a {
+                    color: #1e293b;
+                    text-decoration: none;
+                }
+                .news-title a:hover {
+                    color: #3b82f6;
+                    text-decoration: underline;
+                }
+                .news-summary {
+                    color: #475569;
+                    font-size: 14px;
+                    margin: 0 0 10px 0;
+                    line-height: 1.6;
+                }
+                .news-meta {
+                    font-size: 12px;
+                    color: #94a3b8;
+                    font-weight: 600;
+                    text-transform: uppercase;
+                    letter-spacing: 0.5px;
+                }
+                .no-news {
+                    color: #94a3b8;
+                    font-style: italic;
+                    padding: 10px;
+                }
+                .footer {
+                    text-align: center;
+                    margin-top: 30px;
+                    padding: 20px;
+                    font-size: 13px;
+                    color: #64748b;
+                    background: white;
+                    border-radius: 12px;
+                    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+                }
+                .footer p {
+                    margin: 5px 0;
+                }
+            </style>
+        </head>
+        <body>
+            <div class="header">
+                <h1>🏈 Brigdawg's Sports</h1>
+                <p>Thursday, October 30, 2025</p>
+            </div>
+        
+            <div class="league-section">
+                <div class="league-header" style="background: linear-gradient(135deg, #d01e3c 0%, #ef4444 100%);">
+                    <h2 class="league-title">
+                        <span>🏈</span>
+                        <span>NFL</span>
+                    </h2>
+                </div>
+                <div class="league-content">
+            
+                    <div class="news-item" style="border-left-color: #dc2626;">
+                        <p class="news-title">
+                            <a href="https://www.espn.com/nfl/story/_/id/46756885/2025-nfl-trade-deadline-32-teams-make-deals-add-subtract-players-rosters-depth-chart" target="_blank">Which NFL teams must trade at the deadline? 14 that should add, 13 that should subtract, five that should do nothing</a>
+                        </p>
+                        <p class="news-summary">Could the Lions add help? Will the Jets trade away stars? Should the Giants make any moves? Let's look at which teams might swing deadline deals.</p>
+                        <p class="news-meta">Source: ESPN</p>
+                    </div>
+                    
+                    <div class="news-item" style="border-left-color: #dc2626;">
+                        <p class="news-title">
+                            <a href="https://www.espn.com/nfl/story/_/id/46773369/dexter-lawrence-rips-carl-banks-delusional-comments" target="_blank">Lawrence blasts 'delusional' Giants legend Banks</a>
+                        </p>
+                        <p class="news-summary">Dexter Lawrence ripped Carl Banks over his recent comments, saying the Giants legend is "delusional."</p>
+                        <p class="news-meta">Source: ESPN</p>
+                    </div>
+                    </div></div>
+            <div class="league-section">
+                <div class="league-header" style="background: linear-gradient(135deg, #f97316 0%, #fb923c 100%);">
+                    <h2 class="league-title">
+                        <span>🎓</span>
+                        <span>NCAA Football</span>
+                    </h2>
+                </div>
+                <div class="league-content">
+            
+                    <div class="news-item" style="border-left-color: #ea580c;">
+                        <p class="news-title">
+                            <a href="https://www.espn.com/college-football/story/_/id/46771319/college-football-coaching-carousel-know-lane-kiffin-james-franklin" target="_blank">What we're hearing about the open Power 4 jobs and what comes next</a>
+                        </p>
+                        <p class="news-summary">Coaching changes are happening fast. With a month left in the season, here are six things to monitor.</p>
+                        <p class="news-meta">Source: ESPN</p>
+                    </div>
+                    
+                    <div class="news-item" style="border-left-color: #ea580c;">
+                        <p class="news-title">
+                            <a href="https://www.espn.com/college-football/story/_/id/46747824/college-football-brian-kelly-lsu-fired-five-reasons" target="_blank">Five reasons Brian Kelly failed at LSU</a>
+                        </p>
+                        <p class="news-summary">Kelly's departure could be pinned on trouble with his staff, trouble fitting in or a mad scramble for Lane Kiffin.</p>
+                        <p class="news-meta">Source: ESPN</p>
+                    </div>
+                    </div></div>
+            <div class="league-section">
+                <div class="league-header" style="background: linear-gradient(135deg, #7c3aed 0%, #a78bfa 100%);">
+                    <h2 class="league-title">
+                        <span>🏀</span>
+                        <span>NBA</span>
+                    </h2>
+                </div>
+                <div class="league-content">
+            
+                    <div class="news-item" style="border-left-color: #7c3aed;">
+                        <p class="news-title">
+                            <a href="https://www.espn.com/nba/story/_/id/46775199/how-portland-trail-blazers-nba-grappling-chauncey-billups-stunning-downfall" target="_blank">'I didn't even know he was a gambler': How the Blazers and NBA are grappling with Chauncey Billups' stunning downfall</a>
+                        </p>
+                        <p class="news-summary">The questions inside the Blazers' locker room and across the NBA are the same: How do we reconcile the man we thought we knew -- and a man the federal government believes is a criminal?</p>
+                        <p class="news-meta">Source: ESPN</p>
+                    </div>
+                    
+                    <div class="news-item" style="border-left-color: #7c3aed;">
+                        <p class="news-title">
+                            <a href="https://www.espn.com/nba/story/_/id/46732224/billups-jones-rozier-nba-gambling-scandal-mafia-ties-history" target="_blank">NBA gambling scandal follows familiar Mafia playbook</a>
+                        </p>
+                        <p class="news-summary">Prosecutors say two former NBA players played in rigged poker games run by mob members.</p>
+                        <p class="news-meta">Source: ESPN</p>
+                    </div>
+                    </div></div>
+            <div class="league-section">
+                <div class="league-header" style="background: linear-gradient(135deg, #0891b2 0%, #06b6d4 100%);">
+                    <h2 class="league-title">
+                        <span>⚾</span>
+                        <span>MLB</span>
+                    </h2>
+                </div>
+                <div class="league-content">
+            
+                    <div class="news-item" style="border-left-color: #0891b2;">
+                        <p class="news-title">
+                            <a href="https://www.espn.com/mlb/story/_/id/46776469/mlb-2025-playoffs-world-series-blue-jays-trey-yesavage-history-rookie-rise" target="_blank">How Trey Yesavage met the moment and pushed the Dodgers to the brink</a>
+                        </p>
+                        <p class="news-summary">Six months after making his pro debut, Toronto's rookie shut down L.A. in a World Series start for the ages.</p>
+                        <p class="news-meta">Source: ESPN</p>
+                    </div>
+                    
+                    <div class="news-item" style="border-left-color: #0891b2;">
+                        <p class="news-title">
+                            <a href="https://www.espn.com/mlb/story/_/id/46770026/sources-nationals-finalizing-deal-name-blake-butera-manager" target="_blank">Sources: Nats near hire of Butera, 33, as skipper</a>
+                        </p>
+                        <p class="news-summary">The Nationals are finalizing a deal to hire 33-year old Blake Butera as their new manager, sources told ESPN, which will make him the youngest skipper hired to the position in the major leagues in mor...</p>
+                        <p class="news-meta">Source: ESPN</p>
+                    </div>
+                    </div></div>
+            <div class="league-section">
+                <div class="league-header" style="background: linear-gradient(135deg, #059669 0%, #10b981 100%);">
+                    <h2 class="league-title">
+                        <span>⚡</span>
+                        <span>Fantasy Football</span>
+                    </h2>
+                </div>
+                <div class="league-content">
+            
+                    <div class="news-item" style="border-left-color: #059669;">
+                        <p class="news-title">
+                            <a href="https://www.espn.com/fantasy/football/story/_/id/46770113/fantasy-football-start-sit-trade-value-trends" target="_blank">Fantasy playoff push: Trade targets and what to expect from murky RB rotations</a>
+                        </p>
+                        <p class="news-summary">What to make of backfield rotations, players on the rise and which ones to target as we approach the fantasy playoffs.</p>
+                        <p class="news-meta">Source: ESPN</p>
+                    </div>
+                    
+                    <div class="news-item" style="border-left-color: #059669;">
+                        <p class="news-title">
+                            <a href="https://www.espn.com/fantasy/football/story/_/id/46743696/nfl-fantasy-football-2025-ultimate-playbook-projections-win-probabilities-week-9-shadow-reports-mike-clay" target="_blank">The Playbook: Lineup locks, Shadow Reports for Week 9</a>
+                        </p>
+                        <p class="news-summary">An all-encompassing look at the matchups to exploit or avoid and lineup locks in fantasy, as well as projected scores for all NFL games.</p>
+                        <p class="news-meta">Source: ESPN</p>
+                    </div>
+                    </div></div>
+            <div class="footer">
+                <p>This is your daily automated sports news digest.</p>
+                <p>News sources: ESPN, Yahoo Sports, CBS Sports</p>
+            </div>
+        </body>
+        </html>
+        

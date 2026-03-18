@@ -1,0 +1,22 @@
+{
+  "email": {
+    "sender_email": "brigdawg8@gmail.com",
+    "receiver_emails": ["brigdawg8@gmail.com", "brigham@ballard8.com"],
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "password": "gede bxgw tszr xfxj"
+  },
+  "settings": {
+    "max_stories_per_league": 2,
+    "news_age_hours": 24,
+    "leagues": [
+      "NFL",
+      "NCAA Football",
+      "NBA",
+      "MLB",
+      "Fantasy Football"
+    ]
+  }
+}
+
+

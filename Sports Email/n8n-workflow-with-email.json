@@ -1,0 +1,109 @@
+{
+  "name": "Brigdawg's Sports - Daily Email",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 7 * * *"
+            }
+          ]
+        }
+      },
+      "id": "schedule-trigger",
+      "name": "Daily at 7 AM",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.1,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "command": "cd \"/Users/brighamballard/Desktop/Sports Email\" && /usr/bin/python3 sports_news_aggregator.py"
+      },
+      "id": "execute-script",
+      "name": "Run Sports Aggregator",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [460, 300]
+    },
+    {
+      "parameters": {
+        "command": "cat \"/Users/brighamballard/Desktop/Sports Email/sports_digest_latest.html\""
+      },
+      "id": "read-html",
+      "name": "Read Generated HTML",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [680, 300]
+    },
+    {
+      "parameters": {
+        "authentication": "none",
+        "fromEmail": "your@email.com",
+        "toEmail": "your@email.com, your@email.com",
+        "subject": "=Brigdawg's Sports - {{ $now.format('MMMM dd, yyyy') }}",
+        "emailType": "html",
+        "message": "={{ $json.stdout }}",
+        "options": {}
+      },
+      "id": "send-email",
+      "name": "Send Email",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [900, 300],
+      "credentials": {
+        "smtp": {
+          "id": "1",
+          "name": "Gmail SMTP"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Daily at 7 AM": {
+      "main": [
+        [
+          {
+            "node": "Run Sports Aggregator",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Run Sports Aggregator": {
+      "main": [
+        [
+          {
+            "node": "Read Generated HTML",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read Generated HTML": {
+      "main": [
+        [
+          {
+            "node": "Send Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "staticData": null,
+  "tags": [],
+  "triggerCount": 0,
+  "updatedAt": "2025-10-29T00:00:00.000Z",
+  "versionId": "1"
+}
+

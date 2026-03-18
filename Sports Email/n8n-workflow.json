@@ -1,0 +1,61 @@
+{
+  "name": "Brigdawg's Sports Daily Email",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 7 * * *"
+            }
+          ]
+        }
+      },
+      "id": "schedule-trigger",
+      "name": "Schedule Trigger - 7 AM Daily",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1,
+      "position": [250, 300]
+    },
+    {
+      "parameters": {
+        "command": "python3 sports_news_aggregator.py",
+        "cwd": "/Users/brighamballard/Desktop/Sports Email"
+      },
+      "id": "execute-script",
+      "name": "Run Sports News Aggregator",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [450, 300]
+    }
+  ],
+  "connections": {
+    "Schedule Trigger - 7 AM Daily": {
+      "main": [
+        [
+          {
+            "node": "Run Sports News Aggregator",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
